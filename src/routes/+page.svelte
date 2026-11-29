@@ -1,9 +1,9 @@
 <script>
-    import Icon from "$lib/components/icon/icon.svelte";
+    import Icon from "#lib/components/icon/icon.svelte";
 
-    import youtubeIcon from "$lib/assets/youtube.png";
-    import githubIcon from "$lib/assets/github.png";
-    import penguinmodIcon from "$lib/assets/penguinmod.png";
+    import youtubeIcon from "#lib/assets/youtube.png";
+    import githubIcon from "#lib/assets/github.png";
+    import penguinmodIcon from "#lib/assets/penguinmod.png";
 
 </script>
 
@@ -22,6 +22,7 @@
                 <img src={penguinmodIcon} alt="penguinmod" />
             </a>
         </div>
+        <a href="/projects">&gt; projects</a>
     </div>
     <a class="source" href="https://github.com/jwklong/jwklong.dev" target="_blank">view source</a>
 </div>
@@ -55,6 +56,7 @@
     .socials, .socials a {
         display: inline-block;
         height: 32px;
+        margin-bottom: 0.5em;
     }
 
     .socials img {
@@ -70,11 +72,16 @@
         transform: scale(0.8);
     }
 
+    a {
+        color: inherit;
+        text-decoration: none;
+        font-size: 1rem;
+    }
+
     .source {
         position: absolute;
         left: 8px;
         bottom: 4px;
-        font-size: 1rem;
         color: #888;
         text-decoration: none;
         font-weight: 400;

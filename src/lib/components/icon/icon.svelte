@@ -5,7 +5,8 @@
     import fgBackIcon from './fg-back.svg';
 
     let {
-        size = "0px"
+        size = "0px",
+        factor = 2
     } = $props();
 
     /** @type {HTMLDivElement} */ let fgElement;
@@ -19,9 +20,9 @@
             let cy = rect.y + rect.height / 2;
 
             let dx = (e.clientX - cx) / rect.width;
-            dx = dx / Math.sqrt(Math.abs(dx)) || 0;
+            dx = dx / Math.abs(dx) ** (1 / factor) || 0;
             let dy = (e.clientY - cy) / rect.height;
-            dy = dy / Math.sqrt(Math.abs(dy)) || 0;
+            dy = dy / Math.abs(dy) ** (1 / factor) || 0;
 
             fgFrontElement.style.transform = `rotateY(${dx*15}deg) rotateX(${-dy*15}deg) translateZ(calc(${size} / 64))`;
             fgBackElement.style.transform = `rotateY(${dx*15}deg) rotateX(${-dy*15}deg) translateZ(calc(${size} / -64))`;
