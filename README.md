@@ -1,1 +1,3 @@
-code for my [web site](https://jwklong.dev)
+## Note
+
+test for the [BlocksProgramming](https://blocksprogramming.github.io) website.
